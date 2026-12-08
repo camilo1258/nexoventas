@@ -1,0 +1,86 @@
+# Blueprint de Render: crea los tres servicios Node.js en el plan gratuito (HU-02).
+# En Render: New → Blueprint → elige este repositorio. Render pedirá los valores marcados con sync: false.
+# JWT_SECRET y SERVICE_KEY se generan solos en el grupo nexoventas-secretos; cópialos después
+# a los proyectos de Vercel (catalogo-service y analitica-service), que deben usar los mismos valores.
+
+envVarGroups:
+  - name: nexoventas-secretos
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SERVICE_KEY
+        generateValue: true
+
+services:
+  - type: web
+    name: nexoventas-gateway
+    runtime: node
+    plan: free
+    region: virginia
+    rootDir: services/api-gateway
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - fromGroup: nexoventas-secretos
+      - key: NODE_ENV
+        value: production
+      # URLs públicas de cada servicio, sin barra final. Render Free no permite red privada.
+      - key: IDENTIDAD_URL
+        sync: false
+      - key: VENTAS_URL
+        sync: false
+      - key: CATALOGO_URL
+        sync: false
+      - key: ANALITICA_URL
+        sync: false
+      # URL del cliente web en Vercel, por ejemplo https://nexoventas-web.vercel.app
+      - key: CORS_ORIGINS
+        sync: false
+
+  - type: web
+    name: nexoventas-identidad
+    runtime: node
+    plan: free
+    region: virginia
+    rootDir: services/identidad-service
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - fromGroup: nexoventas-secretos
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: identidad_db
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+
+  - type: web
+    name: nexoventas-ventas
+    runtime: node
+    plan: free
+    region: virginia
+    rootDir: services/ventas-service
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - fromGroup: nexoventas-secretos
+      - key: NODE_ENV
+        value: production
+      # Mismo clúster de Atlas que identidad, otra base lógica.
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: ventas_db
+      # URL pública de catalogo-service en Vercel, sin barra final. La saga la llama con X-Service-Key.
+      - key: CATALOGO_URL
+        sync: false

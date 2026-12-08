@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NexoVentas</string>
+    <string name="title_activity_main">NexoVentas</string>
+    <string name="package_name">mx.nexoventas.app</string>
+    <string name="custom_url_scheme">mx.nexoventas.app</string>
+</resources>

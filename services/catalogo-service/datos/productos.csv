@@ -1,0 +1,225 @@
+sku,nombre,descripcion,categoria,marca,proveedor_rfc,precio_venta,costo,stock,stock_minimo
+HMA-001,Martillo de uña 16 oz mango de fibra de vidrio,Martillo de uña 16 oz mango de fibra de vidrio marca Ferrum.,Herramientas manuales,Ferrum,DFN100315KA1,189.00,118.20,25,10
+HMA-002,Martillo de bola 24 oz,Martillo de bola 24 oz marca Tenaz.,Herramientas manuales,Tenaz,PRS110430GH9,239.00,153.73,80,8
+HMA-003,Mazo de goma 16 oz,Mazo de goma 16 oz marca Forja.,Herramientas manuales,Forja,HPP150923RT2,129.00,85.48,12,10
+HMA-004,Desarmador plano 1/4 x 4 pulgadas,Desarmador plano 1/4 x 4 pulgadas marca Ferrum.,Herramientas manuales,Ferrum,DFN100315KA1,49.00,27.76,109,3
+HMA-005,Desarmador de cruz #2 x 4 pulgadas,Desarmador de cruz #2 x 4 pulgadas marca Tenaz.,Herramientas manuales,Tenaz,HPP150923RT2,49.00,31.94,51,5
+HMA-006,Juego de desarmadores 6 piezas,Juego de desarmadores 6 piezas marca Forja.,Herramientas manuales,Forja,SEC090118LM7,219.00,146.90,26,15
+HMA-007,Pinza de electricista 8 pulgadas,Pinza de electricista 8 pulgadas marca Ferrum.,Herramientas manuales,Ferrum,DFN100315KA1,199.00,112.13,70,10
+HMA-008,Pinza de presión 10 pulgadas,Pinza de presión 10 pulgadas marca Tenaz.,Herramientas manuales,Tenaz,DFN100315KA1,229.00,148.10,20,15
+HMA-009,Pinza de punta 6 pulgadas,Pinza de punta 6 pulgadas marca Forja.,Herramientas manuales,Forja,SEC090118LM7,149.00,90.08,7,8
+HMA-010,Pinza de corte diagonal 7 pulgadas,Pinza de corte diagonal 7 pulgadas marca Ferrum.,Herramientas manuales,Ferrum,HPP150923RT2,169.00,105.79,62,10
+HMA-011,Llave ajustable 8 pulgadas,Llave ajustable 8 pulgadas marca Tenaz.,Herramientas manuales,Tenaz,SEC090118LM7,179.00,121.12,73,10
+HMA-012,Llave ajustable 12 pulgadas,Llave ajustable 12 pulgadas marca Forja.,Herramientas manuales,Forja,DFN100315KA1,279.00,187.15,28,10
+HMA-013,Juego de llaves combinadas 12 piezas,Juego de llaves combinadas 12 piezas marca Ferrum.,Herramientas manuales,Ferrum,ITM180611BN3,649.00,407.89,9,15
+HMA-014,Juego de llaves Allen 9 piezas,Juego de llaves Allen 9 piezas marca Tenaz.,Herramientas manuales,Tenaz,DFN100315KA1,159.00,90.85,22,5
+HMA-015,Flexómetro 5 m,Flexómetro 5 m marca Forja.,Herramientas manuales,Forja,DFN100315KA1,119.00,73.60,79,8
+HMA-016,Flexómetro 8 m,Flexómetro 8 m marca Ferrum.,Herramientas manuales,Ferrum,DFN100315KA1,169.00,103.14,89,5
+HMA-017,Nivel de burbuja 24 pulgadas,Nivel de burbuja 24 pulgadas marca Tenaz.,Herramientas manuales,Tenaz,DFN100315KA1,249.00,154.84,47,8
+HMA-018,Escuadra de carpintero 12 pulgadas,Escuadra de carpintero 12 pulgadas marca Forja.,Herramientas manuales,Forja,DFN100315KA1,139.00,77.14,75,15
+HMA-019,Serrucho 20 pulgadas,Serrucho 20 pulgadas marca Ferrum.,Herramientas manuales,Ferrum,HPP150923RT2,229.00,138.31,69,5
+HMA-020,Arco para segueta con hoja,Arco para segueta con hoja marca Tenaz.,Herramientas manuales,Tenaz,DFN100315KA1,149.00,99.09,81,8
+HMA-021,Cúter profesional 18 mm,Cúter profesional 18 mm marca Forja.,Herramientas manuales,Forja,DFN100315KA1,89.00,49.40,110,5
+HMA-022,Cincel 1 pulgada,Cincel 1 pulgada marca Ferrum.,Herramientas manuales,Ferrum,DFN100315KA1,119.00,77.75,35,10
+HEL-001,Taladro percutor 1/2 pulgada 650 W,Taladro percutor 1/2 pulgada 650 W marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,ITM180611BN3,1199.00,745.62,120,3
+HEL-002,Taladro inalámbrico 20 V con batería,Taladro inalámbrico 20 V con batería marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,1899.00,1071.98,35,15
+HEL-003,Rotomartillo SDS Plus 800 W,Rotomartillo SDS Plus 800 W marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,2499.00,1379.71,74,3
+HEL-004,Esmeriladora angular 4 1/2 pulgadas 750 W,Esmeriladora angular 4 1/2 pulgadas 750 W marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,DFN100315KA1,999.00,640.88,86,5
+HEL-005,Sierra circular 7 1/4 pulgadas 1400 W,Sierra circular 7 1/4 pulgadas 1400 W marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,1999.00,1263.30,88,5
+HEL-006,Caladora 500 W,Caladora 500 W marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,1099.00,605.30,115,15
+HEL-007,Lijadora orbital 1/4 de hoja,Lijadora orbital 1/4 de hoja marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HPP150923RT2,849.00,554.79,67,5
+HEL-008,Atornillador de impacto 20 V,Atornillador de impacto 20 V marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,2199.00,1525.54,27,15
+HEL-009,Pistola de calor 1500 W,Pistola de calor 1500 W marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,649.00,372.54,82,5
+HEL-010,Multiherramienta oscilante 300 W,Multiherramienta oscilante 300 W marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HEB120702QZ4,1349.00,825.33,32,5
+HEL-011,Rebajadora 1/4 pulgada 710 W,Rebajadora 1/4 pulgada 710 W marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,1799.00,1248.19,16,8
+HEL-012,Cepillo eléctrico 3 1/4 pulgadas,Cepillo eléctrico 3 1/4 pulgadas marca Voltix.,Herramientas eléctricas,Voltix,ITM180611BN3,1599.00,964.21,1,3
+HEL-013,Sierra ingletadora 10 pulgadas,Sierra ingletadora 10 pulgadas marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HEB120702QZ4,4299.00,2560.27,70,5
+HEL-014,Pulidora 7 pulgadas 1200 W,Pulidora 7 pulgadas 1200 W marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,PRS110430GH9,1699.00,1092.10,73,5
+HEL-015,Compresor de aire 25 L 2 HP,Compresor de aire 25 L 2 HP marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,3499.00,2251.61,96,8
+HEL-016,Batería 20 V 2 Ah,Batería 20 V 2 Ah marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HEB120702QZ4,899.00,568.26,27,3
+HEL-017,Batería 20 V 4 Ah,Batería 20 V 4 Ah marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,1399.00,883.77,101,3
+HEL-018,Cargador rápido 20 V,Cargador rápido 20 V marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,749.00,466.31,33,15
+HEL-019,Juego de brocas para concreto 5 piezas,Juego de brocas para concreto 5 piezas marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HEB120702QZ4,199.00,115.98,29,10
+HEL-020,Juego de brocas para metal 13 piezas,Juego de brocas para metal 13 piezas marca Tenaz Power.,Herramientas eléctricas,Tenaz Power,HEB120702QZ4,349.00,236.15,78,8
+HEL-021,Disco de corte para metal 4 1/2 pulgadas,Disco de corte para metal 4 1/2 pulgadas marca Voltix.,Herramientas eléctricas,Voltix,HEB120702QZ4,29.00,16.29,29,5
+HEL-022,Disco de diamante 4 1/2 pulgadas,Disco de diamante 4 1/2 pulgadas marca Ferrum Pro.,Herramientas eléctricas,Ferrum Pro,HEB120702QZ4,189.00,118.06,32,8
+TOR-001,Tornillo para madera 1 pulgada caja con 100,Tornillo para madera 1 pulgada caja con 100 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,59.00,36.72,72,3
+TOR-002,Tornillo para madera 1 1/2 pulgadas caja con 100,Tornillo para madera 1 1/2 pulgadas caja con 100 marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,69.00,46.40,18,5
+TOR-003,Tornillo para madera 2 pulgadas caja con 100,Tornillo para madera 2 pulgadas caja con 100 marca Fijamax.,Tornillería y fijación,Fijamax,ITM180611BN3,89.00,53.36,120,10
+TOR-004,Tornillo para tablaroca 1 pulgada caja con 100,Tornillo para tablaroca 1 pulgada caja con 100 marca Rocca.,Tornillería y fijación,Rocca,HEB120702QZ4,55.00,38.18,52,5
+TOR-005,Pija autorroscante 8 x 1/2 pulgada caja con 100,Pija autorroscante 8 x 1/2 pulgada caja con 100 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,65.00,41.33,91,10
+TOR-006,Taquete plástico 1/4 pulgada bolsa con 100,Taquete plástico 1/4 pulgada bolsa con 100 marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,39.00,24.70,84,10
+TOR-007,Taquete plástico 5/16 pulgada bolsa con 100,Taquete plástico 5/16 pulgada bolsa con 100 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,49.00,28.92,4,10
+TOR-008,Clavo estándar 2 pulgadas 1 kg,Clavo estándar 2 pulgadas 1 kg marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,45.00,27.69,102,3
+TOR-009,Clavo estándar 3 pulgadas 1 kg,Clavo estándar 3 pulgadas 1 kg marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,45.00,30.17,81,15
+TOR-010,Clavo para concreto 1 1/2 pulgadas caja con 100,Clavo para concreto 1 1/2 pulgadas caja con 100 marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,79.00,50.42,45,3
+TOR-011,Tuerca hexagonal 1/4 pulgada bolsa con 50,Tuerca hexagonal 1/4 pulgada bolsa con 50 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,35.00,20.59,119,3
+TOR-012,Rondana plana 1/4 pulgada bolsa con 50,Rondana plana 1/4 pulgada bolsa con 50 marca Rocca.,Tornillería y fijación,Rocca,SEC090118LM7,29.00,17.75,0,3
+TOR-013,Perno hexagonal 3/8 x 2 pulgadas bolsa con 25,Perno hexagonal 3/8 x 2 pulgadas bolsa con 25 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,119.00,67.65,61,15
+TOR-014,Ancla expansiva 3/8 pulgada bolsa con 10,Ancla expansiva 3/8 pulgada bolsa con 10 marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,99.00,61.22,95,15
+TOR-015,Grapas para engrapadora caja con 1000,Grapas para engrapadora caja con 1000 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,49.00,29.92,71,10
+TOR-016,Abrazadera sinfín 1/2 pulgada bolsa con 10,Abrazadera sinfín 1/2 pulgada bolsa con 10 marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,69.00,44.95,115,3
+TOR-017,Armella abierta 1 1/2 pulgadas bolsa con 10,Armella abierta 1 1/2 pulgadas bolsa con 10 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,39.00,27.15,111,5
+TOR-018,Bisagra de acero 3 pulgadas par,Bisagra de acero 3 pulgadas par marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,59.00,38.96,46,8
+TOR-019,Escuadra metálica 2 pulgadas bolsa con 4,Escuadra metálica 2 pulgadas bolsa con 4 marca Fijamax.,Tornillería y fijación,Fijamax,DFN100315KA1,45.00,26.70,58,3
+TOR-020,Cadena galvanizada 3 mm por metro,Cadena galvanizada 3 mm por metro marca Rocca.,Tornillería y fijación,Rocca,DFN100315KA1,25.00,17.14,37,10
+PLO-001,Tubo PVC hidráulico 1/2 pulgada 6 m,Tubo PVC hidráulico 1/2 pulgada 6 m marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,119.00,78.33,20,3
+PLO-002,Tubo PVC hidráulico 3/4 pulgada 6 m,Tubo PVC hidráulico 3/4 pulgada 6 m marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,169.00,96.14,90,5
+PLO-003,Codo PVC 1/2 pulgada a 90 grados,Codo PVC 1/2 pulgada a 90 grados marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,9.00,5.52,56,5
+PLO-004,Tee PVC 1/2 pulgada,Tee PVC 1/2 pulgada marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,11.00,7.33,33,15
+PLO-005,Llave de paso 1/2 pulgada,Llave de paso 1/2 pulgada marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,129.00,71.50,104,15
+PLO-006,Llave mezcladora para lavabo,Llave mezcladora para lavabo marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,899.00,614.35,9,5
+PLO-007,Llave para fregadero cuello de ganso,Llave para fregadero cuello de ganso marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,749.00,465.75,24,5
+PLO-008,Regadera cromada de 5 funciones,Regadera cromada de 5 funciones marca AquaFlux.,Plomería,AquaFlux,PRS110430GH9,459.00,258.61,90,5
+PLO-009,Manguera para lavabo 40 cm,Manguera para lavabo 40 cm marca Hidrotec.,Plomería,Hidrotec,PRS110430GH9,59.00,39.71,103,5
+PLO-010,Cinta teflón 3/4 pulgada,Cinta teflón 3/4 pulgada marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,15.00,8.38,36,3
+PLO-011,Pegamento para PVC 250 ml,Pegamento para PVC 250 ml marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,89.00,61.90,36,15
+PLO-012,Destapacaños de émbolo,Destapacaños de émbolo marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,79.00,51.83,36,5
+PLO-013,Válvula de llenado para WC,Válvula de llenado para WC marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,149.00,88.11,65,5
+PLO-014,Sapo para WC universal,Sapo para WC universal marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,69.00,43.63,96,8
+PLO-015,Tubo de cobre 1/2 pulgada 3 m,Tubo de cobre 1/2 pulgada 3 m marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,399.00,230.70,79,15
+PLO-016,Codo de cobre 1/2 pulgada,Codo de cobre 1/2 pulgada marca AquaFlux.,Plomería,AquaFlux,SEC090118LM7,19.00,12.77,113,10
+PLO-017,Coladera de piso 4 pulgadas,Coladera de piso 4 pulgadas marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,119.00,68.53,100,5
+PLO-018,Sifón para lavabo,Sifón para lavabo marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,109.00,71.64,7,3
+PLO-019,Flotador para tinaco,Flotador para tinaco marca Hidrotec.,Plomería,Hidrotec,HPP150923RT2,159.00,107.72,90,15
+PLO-020,Cespol para fregadero,Cespol para fregadero marca AquaFlux.,Plomería,AquaFlux,HPP150923RT2,129.00,78.56,78,10
+ELE-001,Cable THW calibre 12 rollo 100 m,Cable THW calibre 12 rollo 100 m marca Electra MX.,Material eléctrico,Electra MX,ITM180611BN3,1499.00,859.99,2,10
+ELE-002,Cable THW calibre 14 rollo 100 m,Cable THW calibre 14 rollo 100 m marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,1049.00,629.44,101,5
+ELE-003,Contacto doble polarizado,Contacto doble polarizado marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,59.00,39.42,44,5
+ELE-004,Apagador sencillo,Apagador sencillo marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,49.00,29.58,105,8
+ELE-005,Placa decorativa de 2 módulos,Placa decorativa de 2 módulos marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,39.00,26.41,71,15
+ELE-006,Centro de carga 2 polos,Centro de carga 2 polos marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,349.00,232.38,78,10
+ELE-007,Interruptor termomagnético 20 A,Interruptor termomagnético 20 A marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,159.00,94.95,120,5
+ELE-008,Cinta de aislar 19 mm x 18 m,Cinta de aislar 19 mm x 18 m marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,25.00,16.25,17,15
+ELE-009,Extensión eléctrica 3 m,Extensión eléctrica 3 m marca Electra MX.,Material eléctrico,Electra MX,DFN100315KA1,129.00,78.07,83,5
+ELE-010,Multicontacto de 6 salidas con supresor,Multicontacto de 6 salidas con supresor marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,249.00,141.68,118,5
+ELE-011,Clavija polarizada,Clavija polarizada marca Electra MX.,Material eléctrico,Electra MX,DFN100315KA1,35.00,21.25,27,10
+ELE-012,Tubo conduit 1/2 pulgada 3 m,Tubo conduit 1/2 pulgada 3 m marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,69.00,47.36,36,3
+ELE-013,Caja de registro cuadrada,Caja de registro cuadrada marca Electra MX.,Material eléctrico,Electra MX,ITM180611BN3,19.00,12.77,20,10
+ELE-014,Timbre inalámbrico,Timbre inalámbrico marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,299.00,168.39,43,8
+ELE-015,Detector de voltaje sin contacto,Detector de voltaje sin contacto marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,279.00,162.91,78,5
+ELE-016,Multímetro digital,Multímetro digital marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,449.00,308.04,80,15
+ELE-017,Socket de porcelana,Socket de porcelana marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,29.00,16.72,98,8
+ELE-018,Conector rápido bolsa con 50,Conector rápido bolsa con 50 marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,89.00,54.42,31,10
+ELE-019,Supresor de picos 1 salida,Supresor de picos 1 salida marca Electra MX.,Material eléctrico,Electra MX,SEC090118LM7,199.00,126.36,4,15
+ELE-020,Fusible tipo cartucho 30 A,Fusible tipo cartucho 30 A marca Voltix.,Material eléctrico,Voltix,SEC090118LM7,29.00,16.46,63,5
+PIN-001,Pintura vinílica blanca 19 L,Pintura vinílica blanca 19 L marca Brillo.,Pinturas,Brillo,PRS110430GH9,1599.00,1010.20,25,5
+PIN-002,Pintura vinílica blanca 4 L,Pintura vinílica blanca 4 L marca Colorma.,Pinturas,Colorma,PRS110430GH9,449.00,255.25,88,5
+PIN-003,Pintura de esmalte negro 1 L,Pintura de esmalte negro 1 L marca Brillo.,Pinturas,Brillo,PRS110430GH9,219.00,121.16,69,15
+PIN-004,Primario anticorrosivo 1 L,Primario anticorrosivo 1 L marca Colorma.,Pinturas,Colorma,PRS110430GH9,199.00,129.72,118,8
+PIN-005,Impermeabilizante acrílico 5 años 19 L,Impermeabilizante acrílico 5 años 19 L marca Brillo.,Pinturas,Brillo,PRS110430GH9,1899.00,1284.02,66,10
+PIN-006,Sellador vinílico 4 L,Sellador vinílico 4 L marca Colorma.,Pinturas,Colorma,PRS110430GH9,299.00,179.27,11,8
+PIN-007,Thinner estándar 1 L,Thinner estándar 1 L marca Brillo.,Pinturas,Brillo,PRS110430GH9,69.00,45.21,89,5
+PIN-008,Brocha de 2 pulgadas,Brocha de 2 pulgadas marca Colorma.,Pinturas,Colorma,PRS110430GH9,45.00,30.37,71,8
+PIN-009,Brocha de 4 pulgadas,Brocha de 4 pulgadas marca Brillo.,Pinturas,Brillo,PRS110430GH9,89.00,49.45,91,5
+PIN-010,Rodillo de felpa 9 pulgadas,Rodillo de felpa 9 pulgadas marca Colorma.,Pinturas,Colorma,SEC090118LM7,119.00,71.28,72,5
+PIN-011,Charola para rodillo,Charola para rodillo marca Brillo.,Pinturas,Brillo,PRS110430GH9,59.00,38.03,29,3
+PIN-012,Cinta masking 1 pulgada,Cinta masking 1 pulgada marca Colorma.,Pinturas,Colorma,PRS110430GH9,39.00,21.52,33,3
+PIN-013,Lija de agua grano 220,Lija de agua grano 220 marca Brillo.,Pinturas,Brillo,HEB120702QZ4,12.00,7.69,17,5
+PIN-014,Espátula de 3 pulgadas,Espátula de 3 pulgadas marca Colorma.,Pinturas,Colorma,PRS110430GH9,49.00,32.18,34,15
+PIN-015,Pintura en aerosol blanco brillante,Pintura en aerosol blanco brillante marca Brillo.,Pinturas,Brillo,PRS110430GH9,79.00,46.66,3,8
+PIN-016,Pintura en aerosol negro mate,Pintura en aerosol negro mate marca Colorma.,Pinturas,Colorma,HPP150923RT2,79.00,51.25,47,5
+PIN-017,Pintura en aerosol rojo,Pintura en aerosol rojo marca Brillo.,Pinturas,Brillo,PRS110430GH9,79.00,46.48,11,5
+PIN-018,Barniz para madera 1 L,Barniz para madera 1 L marca Colorma.,Pinturas,Colorma,PRS110430GH9,239.00,136.23,42,8
+PIN-019,Extensión para rodillo 1.5 m,Extensión para rodillo 1.5 m marca Brillo.,Pinturas,Brillo,HPP150923RT2,149.00,86.39,100,5
+PIN-020,Plástico para cubrir 4 x 5 m,Plástico para cubrir 4 x 5 m marca Colorma.,Pinturas,Colorma,PRS110430GH9,49.00,28.55,115,3
+JAR-001,Manguera reforzada 15 m 1/2 pulgada,Manguera reforzada 15 m 1/2 pulgada marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,299.00,196.83,85,15
+JAR-002,Manguera reforzada 30 m 1/2 pulgada,Manguera reforzada 30 m 1/2 pulgada marca Verdia.,Jardinería,Verdia,DFN100315KA1,549.00,326.54,119,8
+JAR-003,Pistola de riego de 7 funciones,Pistola de riego de 7 funciones marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,149.00,93.63,91,5
+JAR-004,Aspersor giratorio,Aspersor giratorio marca Verdia.,Jardinería,Verdia,DFN100315KA1,119.00,68.68,34,10
+JAR-005,Pala cuadrada mango largo,Pala cuadrada mango largo marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,289.00,200.74,61,10
+JAR-006,Pala redonda mango largo,Pala redonda mango largo marca Verdia.,Jardinería,Verdia,DFN100315KA1,289.00,199.07,1,5
+JAR-007,Rastrillo de 16 dientes,Rastrillo de 16 dientes marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,179.00,112.09,3,10
+JAR-008,Tijera para podar,Tijera para podar marca Verdia.,Jardinería,Verdia,DFN100315KA1,199.00,117.53,88,15
+JAR-009,Carretilla 5 pies cúbicos,Carretilla 5 pies cúbicos marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,1299.00,881.40,57,5
+JAR-010,Bieldo de 4 dientes,Bieldo de 4 dientes marca Verdia.,Jardinería,Verdia,DFN100315KA1,259.00,170.66,77,5
+JAR-011,Azadón,Azadón marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,219.00,125.48,4,5
+JAR-012,Machete 22 pulgadas,Machete 22 pulgadas marca Verdia.,Jardinería,Verdia,DFN100315KA1,159.00,103.35,43,3
+JAR-013,Desbrozadora a gasolina 26 cc,Desbrozadora a gasolina 26 cc marca Tenaz.,Jardinería,Tenaz,HEB120702QZ4,3299.00,1883.33,28,10
+JAR-014,Podadora eléctrica 1200 W,Podadora eléctrica 1200 W marca Verdia.,Jardinería,Verdia,DFN100315KA1,2799.00,1617.78,92,3
+JAR-015,Maceta plástica 30 cm,Maceta plástica 30 cm marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,89.00,57.51,13,8
+JAR-016,Tierra preparada 20 L,Tierra preparada 20 L marca Verdia.,Jardinería,Verdia,DFN100315KA1,79.00,49.55,6,10
+JAR-017,Fertilizante granulado 1 kg,Fertilizante granulado 1 kg marca Tenaz.,Jardinería,Tenaz,DFN100315KA1,99.00,59.27,77,15
+JAR-018,Guantes de jardinería,Guantes de jardinería marca Verdia.,Jardinería,Verdia,DFN100315KA1,69.00,38.93,101,10
+JAR-019,Conector rápido para manguera,Conector rápido para manguera marca Tenaz.,Jardinería,Tenaz,SEC090118LM7,39.00,23.37,29,3
+JAR-020,Regadera plástica 10 L,Regadera plástica 10 L marca Verdia.,Jardinería,Verdia,DFN100315KA1,129.00,79.13,117,8
+SEG-001,Casco de seguridad con ajuste de matraca,Casco de seguridad con ajuste de matraca marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,159.00,92.81,30,8
+SEG-002,Lentes de seguridad claros,Lentes de seguridad claros marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,49.00,33.35,63,15
+SEG-003,Guantes de carnaza,Guantes de carnaza marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,69.00,47.97,88,15
+SEG-004,Guantes de nitrilo caja con 100,Guantes de nitrilo caja con 100 marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,249.00,140.38,21,5
+SEG-005,Tapones auditivos par,Tapones auditivos par marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,15.00,9.05,37,15
+SEG-006,Orejeras de protección,Orejeras de protección marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,219.00,127.14,64,8
+SEG-007,Respirador de media cara,Respirador de media cara marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,389.00,270.61,98,15
+SEG-008,Cubrebocas N95 caja con 10,Cubrebocas N95 caja con 10 marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,199.00,118.02,68,5
+SEG-009,Chaleco reflejante,Chaleco reflejante marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,99.00,67.62,24,5
+SEG-010,Botas de seguridad talla 26,Botas de seguridad talla 26 marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,899.00,513.87,65,5
+SEG-011,Botas de seguridad talla 27,Botas de seguridad talla 27 marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,899.00,579.82,90,3
+SEG-012,Botas de seguridad talla 28,Botas de seguridad talla 28 marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,899.00,596.25,7,15
+SEG-013,Arnés de seguridad de cuerpo completo,Arnés de seguridad de cuerpo completo marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,1199.00,808.00,24,10
+SEG-014,Faja lumbar,Faja lumbar marca Escudo.,Seguridad industrial,Escudo,SEC090118LM7,249.00,138.34,8,10
+SEG-015,Careta para soldar,Careta para soldar marca Fortia.,Seguridad industrial,Fortia,PRS110430GH9,349.00,197.65,75,15
+SEG-016,Cono vial 70 cm,Cono vial 70 cm marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,229.00,144.53,24,5
+SEG-017,Cinta de precaución 300 m,Cinta de precaución 300 m marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,149.00,90.71,39,5
+SEG-018,Extintor PQS 4.5 kg,Extintor PQS 4.5 kg marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,799.00,444.99,71,3
+SEG-019,Botiquín de primeros auxilios,Botiquín de primeros auxilios marca Fortia.,Seguridad industrial,Fortia,HEB120702QZ4,399.00,277.14,46,5
+SEG-020,Rodilleras de trabajo,Rodilleras de trabajo marca Escudo.,Seguridad industrial,Escudo,HEB120702QZ4,189.00,113.09,61,8
+ADH-001,Silicón transparente 280 ml,Silicón transparente 280 ml marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,79.00,53.66,69,5
+ADH-002,Silicón blanco 280 ml,Silicón blanco 280 ml marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,79.00,45.63,82,5
+ADH-003,Pistola para silicón,Pistola para silicón marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,99.00,60.12,3,10
+ADH-004,Pegamento epóxico 2 tubos,Pegamento epóxico 2 tubos marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,69.00,38.30,47,8
+ADH-005,Adhesivo instantáneo 3 g,Adhesivo instantáneo 3 g marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,29.00,18.22,117,5
+ADH-006,Pegamento blanco 1 L,Pegamento blanco 1 L marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,89.00,49.30,33,10
+ADH-007,Espuma de poliuretano 750 ml,Espuma de poliuretano 750 ml marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,169.00,107.22,77,5
+ADH-008,Sellador acrílico para juntas,Sellador acrílico para juntas marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,89.00,54.36,108,3
+ADH-009,Cinta doble cara 19 mm,Cinta doble cara 19 mm marca Rocca.,Adhesivos y construcción,Rocca,HPP150923RT2,59.00,41.09,40,5
+ADH-010,Cinta ducto gris 48 mm,Cinta ducto gris 48 mm marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,89.00,51.21,17,5
+ADH-011,Resanador para madera 250 g,Resanador para madera 250 g marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,79.00,54.55,112,3
+ADH-012,Pegazulejo 20 kg,Pegazulejo 20 kg marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,149.00,97.88,75,3
+ADH-013,Cemento gris 50 kg,Cemento gris 50 kg marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,249.00,150.23,82,15
+ADH-014,Yeso 40 kg,Yeso 40 kg marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,139.00,77.17,68,5
+ADH-015,Boquilla sin arena 5 kg,Boquilla sin arena 5 kg marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,99.00,55.80,3,15
+ADH-016,Mortero 25 kg,Mortero 25 kg marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,119.00,76.48,38,3
+ADH-017,Cal hidratada 25 kg,Cal hidratada 25 kg marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,89.00,58.30,93,10
+ADH-018,Arena cernida bulto 40 kg,Arena cernida bulto 40 kg marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,69.00,43.54,79,8
+ADH-019,Grava bulto 40 kg,Grava bulto 40 kg marca Rocca.,Adhesivos y construcción,Rocca,DFN100315KA1,69.00,43.51,0,8
+ADH-020,Malla electrosoldada 2.5 x 6 m,Malla electrosoldada 2.5 x 6 m marca Fijamax.,Adhesivos y construcción,Fijamax,DFN100315KA1,449.00,272.94,84,3
+ILU-001,Foco LED 9 W luz blanca,Foco LED 9 W luz blanca marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,39.00,22.84,108,10
+ILU-002,Foco LED 9 W luz cálida,Foco LED 9 W luz cálida marca Lumina.,Iluminación,Lumina,SEC090118LM7,39.00,23.08,76,15
+ILU-003,Foco LED 12 W luz blanca,Foco LED 12 W luz blanca marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,55.00,33.09,89,15
+ILU-004,Foco LED 15 W luz blanca,Foco LED 15 W luz blanca marca Lumina.,Iluminación,Lumina,HEB120702QZ4,69.00,46.47,29,8
+ILU-005,Tubo LED T8 18 W,Tubo LED T8 18 W marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,99.00,59.24,27,8
+ILU-006,Panel LED 60 x 60 cm 40 W,Panel LED 60 x 60 cm 40 W marca Lumina.,Iluminación,Lumina,SEC090118LM7,549.00,333.21,70,15
+ILU-007,Lámpara de emergencia LED,Lámpara de emergencia LED marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,399.00,239.72,4,5
+ILU-008,Reflector LED 50 W,Reflector LED 50 W marca Lumina.,Iluminación,Lumina,SEC090118LM7,349.00,205.16,36,3
+ILU-009,Reflector LED 100 W,Reflector LED 100 W marca Electra MX.,Iluminación,Electra MX,PRS110430GH9,599.00,390.14,39,15
+ILU-010,Lámpara solar con sensor de movimiento,Lámpara solar con sensor de movimiento marca Lumina.,Iluminación,Lumina,SEC090118LM7,449.00,282.73,99,3
+ILU-011,Linterna recargable,Linterna recargable marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,249.00,154.06,65,3
+ILU-012,Lámpara de mano LED,Lámpara de mano LED marca Lumina.,Iluminación,Lumina,SEC090118LM7,129.00,74.03,73,10
+ILU-013,Tira LED 5 m,Tira LED 5 m marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,299.00,170.15,30,10
+ILU-014,Sensor de movimiento para techo,Sensor de movimiento para techo marca Lumina.,Iluminación,Lumina,SEC090118LM7,249.00,146.36,29,8
+ILU-015,Plafón LED 18 W,Plafón LED 18 W marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,199.00,128.12,22,8
+ILU-016,Lámpara de escritorio LED,Lámpara de escritorio LED marca Lumina.,Iluminación,Lumina,SEC090118LM7,349.00,208.95,40,3
+ILU-017,Spot LED empotrable 7 W,Spot LED empotrable 7 W marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,89.00,54.88,101,5
+ILU-018,Arbotante exterior,Arbotante exterior marca Lumina.,Iluminación,Lumina,SEC090118LM7,389.00,241.35,20,5
+ILU-019,Foco inteligente Wi-Fi,Foco inteligente Wi-Fi marca Electra MX.,Iluminación,Electra MX,SEC090118LM7,229.00,127.00,44,5
+ILU-020,Lámpara colgante industrial,Lámpara colgante industrial marca Lumina.,Iluminación,Lumina,SEC090118LM7,459.00,304.77,98,8
+ACC-001,Pilas alcalinas AA paquete con 4,Pilas alcalinas AA paquete con 4 marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,79.00,45.42,21,3
+ACC-002,Pilas alcalinas AAA paquete con 4,Pilas alcalinas AAA paquete con 4 marca Nexa.,Electrónica y accesorios,Nexa,ITM180611BN3,79.00,51.09,80,8
+ACC-003,Pila 9 V,Pila 9 V marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,69.00,43.57,54,8
+ACC-004,Cargador USB-C 20 W,Cargador USB-C 20 W marca Nexa.,Electrónica y accesorios,Nexa,HPP150923RT2,249.00,146.01,106,10
+ACC-005,Cable USB-C 1 m,Cable USB-C 1 m marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,129.00,74.73,92,5
+ACC-006,Batería portátil 10000 mAh,Batería portátil 10000 mAh marca Nexa.,Electrónica y accesorios,Nexa,ITM180611BN3,499.00,307.75,97,8
+AUD-015,Audífonos BT-200,Audífonos BT-200 marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,749.00,446.46,12,5
+ACC-008,Bocina Bluetooth portátil,Bocina Bluetooth portátil marca Nexa.,Electrónica y accesorios,Nexa,ITM180611BN3,899.00,534.63,98,8
+ACC-009,Audífonos alámbricos con micrófono,Audífonos alámbricos con micrófono marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,199.00,125.42,97,10
+ACC-010,Radio portátil AM/FM,Radio portátil AM/FM marca Nexa.,Electrónica y accesorios,Nexa,PRS110430GH9,399.00,249.74,74,5
+ACC-011,Cámara de seguridad Wi-Fi,Cámara de seguridad Wi-Fi marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,899.00,551.26,56,8
+ACC-012,Contacto inteligente Wi-Fi,Contacto inteligente Wi-Fi marca Nexa.,Electrónica y accesorios,Nexa,HEB120702QZ4,279.00,176.85,105,8
+ACC-013,Timbre con cámara Wi-Fi,Timbre con cámara Wi-Fi marca Voltix.,Electrónica y accesorios,Voltix,DFN100315KA1,1299.00,735.30,86,5
+ACC-014,Candado de combinación,Candado de combinación marca Nexa.,Electrónica y accesorios,Nexa,ITM180611BN3,149.00,104.24,31,5
+ACC-015,Candado de latón 40 mm,Candado de latón 40 mm marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,179.00,113.09,1,3
+ACC-016,Cerradura de pomo para recámara,Cerradura de pomo para recámara marca Nexa.,Electrónica y accesorios,Nexa,ITM180611BN3,299.00,191.43,97,15
+ACC-017,Cerradura de sobreponer,Cerradura de sobreponer marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,449.00,262.78,19,5
+ACC-018,Chapa electrónica con teclado,Chapa electrónica con teclado marca Nexa.,Electrónica y accesorios,Nexa,SEC090118LM7,2499.00,1621.43,22,8
+ACC-019,Detector de humo,Detector de humo marca Voltix.,Electrónica y accesorios,Voltix,ITM180611BN3,249.00,167.83,77,5
+ACC-020,Cinta métrica láser 40 m,Cinta métrica láser 40 m marca Nexa.,Electrónica y accesorios,Nexa,SEC090118LM7,1199.00,766.36,0,3

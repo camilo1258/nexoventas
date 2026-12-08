@@ -1,0 +1,31 @@
+# Dependencias y builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Variables de entorno (solo se versionan los .env.example)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Plataformas
+.vercel/
+.expo/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+
+.gradle/
+build/
+local.properties
+*.apk
